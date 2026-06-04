@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered sailing raft inside the 66dp safe zone (pixels 21 to 87) -->
+    <!-- Mast -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M52,24h4v34h-4z" />
+    
+    <!-- Large White Sail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,26 L78,45 L56,50 Z" />
+    
+    <!-- Small Left Sail -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M52,29 L32,46 L52,48 Z" />
+    
+    <!-- Solid wooden raft hull -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M24,54 h60 l-8,14 h-44z" />
+    
+    <!-- Logs texture cuts -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M28,56h52v2h-52zm4,4h44v2h-44zm4,4h36v2h-36z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Ocean Survival 3D",
+  "description": "An immersive, beautifully optimized offline 3D ocean survival game built in Jetpack Compose, featuring a dynamic weather system, rafting, fishing, crafting, and shark battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
